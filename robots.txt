@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mrsmalljobplumber.co.uk/sitemap.xml
