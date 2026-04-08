@@ -1,3 +1,8 @@
+.wrapper {
+   max-width: 1000px;
+   margin: 0 auto;
+}
+
 html {
    box-sizing: border-box;
 }
@@ -78,8 +83,52 @@ p {
 }
 
 #hero {
+   max-width: 1000px;
    margin: 0 auto;
    padding: 20px;
+}
+
+.text-center {
+   text-align: center;
+}
+
+.section-title-bar {
+   text-align: center;
+   background: #484848;
+}
+
+.content-pad-left {
+   padding-left: 10px;
+}
+
+.max-w-1000 {
+   max-width: 1000px;
+}
+
+.info-text-box {
+   max-width: 500px;
+   margin: 0 auto;
+   text-align: left;
+}
+
+.small-text {
+   font-size: 16px;
+}
+
+.max-w-1200-center {
+   max-width: 1200px;
+   margin: 0 auto;
+   text-align: center;
+}
+
+.legal-bar {
+   background: #484848;
+   color: #fff;
+   padding: 20px 0;
+}
+
+.text-justify {
+   text-align: justify;
 }
 
 .button-link {
