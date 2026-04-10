@@ -59,6 +59,10 @@ a:focus {
    border-bottom: 1px solid var(--line);
 }
 
+#hours {
+   text-align: center;
+}
+
 h1,
 h2,
 h3 {
@@ -288,6 +292,96 @@ ul {
    color: #ffffff;
    font-weight: 700;
    text-align: center;
+}
+
+.google-panel {
+   background: #ffffff;
+   border: 2px solid #dadce0;
+   border-radius: 12px;
+   padding: 1.5rem 1rem 1rem;
+   color: #0f172a;
+   text-align: center;
+   position: relative;
+   overflow: hidden;
+}
+
+.google-panel::before {
+   content: '';
+   position: absolute;
+   top: 0;
+   left: 0;
+   right: 0;
+   height: 5px;
+   background: linear-gradient(90deg, #4285F4 25%, #EA4335 25% 50%, #FBBC05 50% 75%, #34A853 75%);
+}
+
+.google-heading {
+   font-size: clamp(1.5rem, 3.4vw, 2rem);
+   margin: 0.25rem 0 0.4rem;
+}
+
+.g-blue  { color: #4285F4; }
+.g-red   { color: #EA4335; }
+.g-yellow{ color: #FBBC05; }
+.g-green { color: #34A853; }
+
+.google-stars {
+   font-size: 2.2rem;
+   color: #FBBC05;
+   letter-spacing: 3px;
+   margin: 0 0 0.6rem;
+   line-height: 1;
+}
+
+.button-google {
+   background: #4285F4;
+}
+
+.button-google:hover,
+.button-google:focus {
+   background: #3367D6;
+   color: #ffffff;
+}
+
+.button-google-outline {
+   background: #ffffff;
+   color: #4285F4;
+   border: 2px solid #4285F4;
+}
+
+.button-google-outline:hover,
+.button-google-outline:focus {
+   background: #e8f0fe;
+   color: #3367D6;
+}
+
+.home-card {
+   background: var(--surface);
+   border: 1px solid var(--line);
+   border-top: 5px solid var(--brand);
+   border-radius: 14px;
+   padding: 2.25rem 1.75rem 1.75rem;
+   text-align: center;
+   box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+   max-width: 100%;
+   margin: 0;
+}
+
+.home-card h1 + h1 {
+   color: var(--muted);
+   font-size: clamp(1.3rem, 3vw, 1.75rem);
+   margin-bottom: 0;
+}
+
+.home-contact {
+   margin: 1.25rem 0 0;
+   display: flex;
+   flex-direction: column;
+   gap: 0.15rem;
+}
+
+.home-contact .contact-line {
+   margin: 0;
 }
 
 .cards {
